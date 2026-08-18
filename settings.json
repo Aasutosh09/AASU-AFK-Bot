@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "OneBlox-WhI8.aternos.me",
+    "port": 27806,
     "version": "1.20.1",
     "try-creative": false
   },
